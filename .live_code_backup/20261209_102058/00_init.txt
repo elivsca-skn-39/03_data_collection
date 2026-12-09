@@ -1,0 +1,4 @@
+# 터미널 열어서 uv로 파이썬 설치
+uv python install 3.13.17
+
+uv init --bare --name data-collection --python 3.13.17
